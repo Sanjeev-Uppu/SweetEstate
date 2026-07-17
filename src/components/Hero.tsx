@@ -166,7 +166,8 @@ export default function Hero() {
             className="mt-4 max-w-2xl font-serif text-[2.6rem] font-semibold leading-[1.08] tracking-tight text-[#5B0A14] sm:text-6xl lg:text-[4rem]"
           >
             Pioneers of Live Ghee Bobbatlu
-            <span className="block text-[#9C7A1E]">Since 2011</span>
+            <span className="block text-[#9C7A1E]">A Tradition of Freshness!!</span>
+            <span className="block text-[#333332]">Since 2011</span>
           </motion.h1>
 
           {/* description */}

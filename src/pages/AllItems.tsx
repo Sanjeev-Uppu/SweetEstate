@@ -4,23 +4,18 @@ import Seo from "@/components/Seo";
 import SectionTitle from "@/components/SectionTitle";
 import ProductCard from "@/components/ProductCard";
 import { sweets, hots, crafts } from "@/utils/loadImages";
-import { prasadamNames } from "@/data/site";
+ 
 import type { Item } from "@/utils/loadImages";
 
 type Group = { id: string; label: string; items: Item[] };
 
-const prasadam: Item[] = prasadamNames.map((name, i) => ({
-  id: `prasadam-${i}`,
-  src: sweets[i % Math.max(sweets.length, 1)]?.src ?? "",
-  name,
-  file: `prasadam-${i}`,
-}));
+ 
 
 const groups: Group[] = [
   { id: "sweets", label: "Sweets", items: sweets },
   { id: "hots", label: "Hot Items", items: hots },
   { id: "crafts", label: "Crafts & Gifting", items: crafts },
-  { id: "prasadam", label: "Prasadam", items: prasadam },
+   
 ];
 
 type View = "grid" | "list";

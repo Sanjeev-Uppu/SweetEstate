@@ -8,8 +8,8 @@ export const business = {
   tagline: "Pioneers of Live Ghee Bobbatlu Since 2011",
   subHeading: "We Specialised in Pelli Kavillu & Sarelu",
   phone: "7674095588",
-  phoneDisplay: "+91 76740 95588",
-  whatsapp: "917674095588",
+  phoneDisplay: "+91 76740 95588, +91 9989901516",
+  whatsapp: "9176740 95588",
   email: "hello@sweetestate.in",
   since: 2011,
   city: "Visakhapatnam",
@@ -90,13 +90,7 @@ export const craftNames = [
   "Traditional Hamper",
 ];
 
-export const prasadamNames = [
-  "Pulihora",
-  "Sakkara Pongal",
-  "Daddojanam",
-  "Chakkera Pongali",
-  "Kesari Bath",
-];
+ 
 
 export const aboutStory = [
   "Founded in 2011, Tapeswaram Vari Sweet Estate carries forward generations of South Indian sweet-making craft, rooted in the legendary Bobbatlu tradition of Tapeswaram.",
