@@ -3,8 +3,8 @@
 
 export const business = {
   brand: "Tapeswaram Vari",
-  name: "SWEET ESTATE",
-  fullName: "Tapeswaram Vari Sweet Estate",
+  name: "SweetEstate",
+  fullName: "Tapeswaram Vari SweetEstate",
   tagline: "Pioneers of Live Ghee Bobbatlu Since 2011",
   subHeading: "We Specialised in Pelli Kavillu & Sarelu",
   phone: "7674095588",
@@ -93,7 +93,7 @@ export const craftNames = [
  
 
 export const aboutStory = [
-  "Founded in 2011, Tapeswaram Vari Sweet Estate carries forward generations of South Indian sweet-making craft, rooted in the legendary Bobbatlu tradition of Tapeswaram.",
+  "Founded in 2011, Tapeswaram Vari SweetEstate carries forward generations of South Indian sweet-making craft, rooted in the legendary Bobbatlu tradition of Tapeswaram.",
   "We were the first to bring Live Ghee Bobbatlu to Visakhapatnam — prepared in front of you, in pure desi ghee, every single day.",
   "Our specialty Pelli Kavillu and Sarelu have graced thousands of weddings, festivals and family ceremonies across Andhra Pradesh.",
   "Every piece is handcrafted in small batches using time-honoured recipes, the finest ingredients and uncompromising purity — the way your grandmother would have made them.",

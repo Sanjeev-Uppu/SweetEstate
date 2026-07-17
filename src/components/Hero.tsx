@@ -137,7 +137,7 @@ export default function Hero() {
           <motion.img
             variants={fadeUp}
             src={logo}
-            alt="Sweet Estate Logo"
+            alt="SweetEstate Logo"
             className="mb-7 h-16 w-16 object-contain lg:h-[4.5rem] lg:w-[4.5rem]"
           />
 
@@ -157,7 +157,7 @@ export default function Hero() {
             variants={fadeUp}
             className="font-serif text-sm uppercase tracking-[0.5em] text-[#9C7A1E]"
           >
-            Sweet Estate
+            SweetEstate
           </motion.p>
 
           {/* headline */}
@@ -282,7 +282,7 @@ export default function Hero() {
               <div className="relative overflow-hidden rounded-[1.75rem] sm:rounded-[2.25rem]">
                 <img
                   src={heroImg}
-                  alt="Sweet Estate Premium Bobbatlu Collection"
+                  alt="SweetEstate Premium Bobbatlu Collection"
                   loading="eager"
                   fetchPriority="high"
                   width={640}

@@ -40,7 +40,7 @@ export default function AllItems() {
     <>
       <Seo
         title="All Items"
-        description="Browse the complete catalogue — sweets, hot snacks, prasadam and bespoke gifting from Tapeswaram Vari Sweet Estate."
+        description="Browse the complete catalogue — sweets, hot snacks, prasadam and bespoke gifting from Tapeswaram Vari SweetEstate."
         path="/all-items"
       />
 

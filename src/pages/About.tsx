@@ -11,7 +11,7 @@ export default function About() {
     <>
       <Seo
         title="About Us"
-        description="Our family-run sweet estate has been crafting Live Ghee Bobbatlu, Pelli Kavillu and traditional sweets since 2011."
+        description="Our family-run SweetEstate has been crafting Live Ghee Bobbatlu, Pelli Kavillu and traditional sweets since 2011."
         path="/about"
       />
 

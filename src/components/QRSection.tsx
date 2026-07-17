@@ -25,7 +25,7 @@ export default function QRSection() {
             <div className="rounded-3xl border border-gold/40 bg-cream p-6 shadow-lg">
               <img
                 src={qr}
-                alt="QR code to follow Tapeswaram Vari Sweet Estate"
+                alt="QR code to follow Tapeswaram Vari SweetEstate"
                 width={260}
                 height={260}
                 loading="lazy"

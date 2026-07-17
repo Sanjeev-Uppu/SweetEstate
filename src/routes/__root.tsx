@@ -77,10 +77,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Tapeswaram Vari Sweet Estate" },
+      { title: "Tapeswaram Vari SweetEstate" },
       { name: "description", content: "Pioneers of Live Ghee Bobbatlu Since 2011 — Premium South Indian sweets, hot snacks and traditional gifting." },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "Tapeswaram Vari Sweet Estate" },
+      { property: "og:site_name", content: "Tapeswaram Vari SweetEstate" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
